@@ -37,5 +37,5 @@
   ],
   "files.autoSave": "afterDelay",
   "idf.flashType": "UART",
-  "idf.currentSetup": "/home/adesandr/esp/v5.5.1/esp-idf"
+  "idf.currentSetup": "C:\\esp\\v6.1\\esp-idf"
 }

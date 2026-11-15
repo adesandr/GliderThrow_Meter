@@ -123,7 +123,7 @@ static void initialise_wifi(void *arg)
 
     ESP_ERROR_CHECK(esp_wifi_set_mode(WIFI_MODE_STA));
 
-    ESP_ERROR_CHECK(esp_wifi_set_config(ESP_IF_WIFI_STA, &wifi_config));
+    ESP_ERROR_CHECK(esp_wifi_set_config(WIFI_IF_STA, &wifi_config));
 
     ESP_ERROR_CHECK(esp_wifi_start());
 
@@ -182,6 +182,19 @@ esp_err_t _http_event_handler(esp_http_client_event_t *evt)
 
         case HTTP_EVENT_ON_HEADER:
 
+            ESP_LOGD(TAG, "HTTP_EVENT_ON_HEADER");
+
+            break;
+
+        case HTTP_EVENT_ON_HEADERS_COMPLETE:
+
+            ESP_LOGD(TAG, "HTTP_EVENT_ON_HEADERS_COMPLETE");
+
+            break;
+
+        case HTTP_EVENT_ON_STATUS_CODE:
+
+            ESP_LOGD(TAG, "HTTP_EVENT_ON_STATUS_CODE");
 
             break;
 
